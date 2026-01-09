@@ -1,0 +1,23 @@
+{
+  "name": "framework/ui-scaffold",
+  "description": "YAML driven Laravel scaffolding package",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "YourOrg\\UiScaffold\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.1",
+    "illuminate/support": "^10.0|^11.0",
+    "symfony/yaml": "^6.0"
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Framework\\UiScaffold\\UiScaffoldServiceProvider"
+      ]
+    }
+  }
+}
