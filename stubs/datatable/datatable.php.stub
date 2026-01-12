@@ -1,0 +1,16 @@
+<?php
+
+namespace App\DataTables;
+
+use App\Models\{{ model }};
+use Yajra\DataTables\Facades\DataTables;
+
+class {{ class }}
+{
+    public function handle()
+    {
+        return DataTables::of({{ model }}::query())
+            {{ columns }}
+            ->make(true);
+    }
+}

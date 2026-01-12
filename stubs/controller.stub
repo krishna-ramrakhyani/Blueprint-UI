@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Models\{{ model }};
+use Illuminate\Http\Request;
+
+class {{ controller }} extends Controller
+{
+    public function index()
+    {
+        return {{ model }}::all();
+    }
+
+    public function store(Request $request)
+    {
+        {{ model }}::create($request->all());
+        return redirect()->back();
+    }
+}

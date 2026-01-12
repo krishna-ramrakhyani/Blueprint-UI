@@ -1,0 +1,13 @@
+@extends('layouts.app')
+
+@section('styles')
+    {{ datatable('{{ resource }}')->styles() }}
+@endsection
+
+@section('main-content')
+    {{ datatable('{{ resource }}') }}
+@endsection
+s
+@section('scripts')
+    {{ datatable('{{ resource }}')->scripts() }}
+@endsection

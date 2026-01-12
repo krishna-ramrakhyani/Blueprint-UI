@@ -1,0 +1,10 @@
+document.addEventListener('DOMContentLoaded', function () {
+    $('#{{ table_id }}').DataTable({
+        processing: true,
+        serverSide: true,
+        ajax: '{{ route }}',
+        columns: [
+            {{ columns }}
+        ]
+    });
+});
