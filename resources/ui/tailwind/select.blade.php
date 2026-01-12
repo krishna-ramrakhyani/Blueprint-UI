@@ -1,10 +1,5 @@
-<select
-        name="{{ $name }}"
-        class="w-full border rounded px-3 py-2"
->
-    @foreach($options as $key => $label)
-        <option value="{{ $key }}" @selected(old($name) == $key)>
-            {{ $label }}
-        </option>
-    @endforeach
+<select name="{{ $name }}" class="border rounded px-3 py-2 {{ $class }}">
+        @foreach($options as $k => $v)
+                <option value="{{ $k }}" {{ $k == $value ? 'selected' : '' }}>{{ $v }}</option>
+        @endforeach
 </select>

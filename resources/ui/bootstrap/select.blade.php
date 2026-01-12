@@ -1,5 +1,5 @@
-<select name="{{ $name }}" class="form-select">
-    @foreach($options as $key => $label)
-        <option value="{{ $key }}">{{ $label }}</option>
-    @endforeach
+<select name="{{ $name }}" class="form-select {{ $class }}">
+        @foreach($options as $k => $v)
+                <option value="{{ $k }}" {{ $k == $value ? 'selected' : '' }}>{{ $v }}</option>
+        @endforeach
 </select>

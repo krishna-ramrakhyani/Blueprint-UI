@@ -1,8 +1,4 @@
-<form method="POST" action="{{ $action }}">
+<form method="{{ $method }}" action="{{ $action }}" class="space-y-4">
     @csrf
-    {{ $slot }}
-
-    <div class="mt-4">
-        @include('vendor.ui-scaffold.tailwind.button', ['slot' => 'Save'])
-    </div>
+    {!! $content !!}
 </form>

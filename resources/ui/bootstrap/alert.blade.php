@@ -1,3 +1,3 @@
-<div class="alert alert-{{ $type ?? 'success' }}">
-    {{ $slot }}
+<div class="alert alert-{{ $type }}">
+    {!! $content !!}
 </div>

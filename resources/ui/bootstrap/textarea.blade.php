@@ -1,1 +1,1 @@
-<textarea name="{{ $name }}" class="form-control">{{ old($name, $value ?? '') }}</textarea>
+<textarea name="{{ $name }}" class="form-control {{ $class }}">{{ $value }}</textarea>

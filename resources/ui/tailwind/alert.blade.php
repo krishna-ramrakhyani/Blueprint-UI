@@ -1,3 +1,3 @@
-<div class="p-4 rounded bg-{{ $type === 'error' ? 'red' : 'green' }}-100 text-{{ $type === 'error' ? 'red' : 'green' }}-800">
-    {{ $slot }}
+<div class="bg-{{ $type }}-100 text-{{ $type }}-800 px-4 py-2 rounded">
+    {!! $content !!}
 </div>

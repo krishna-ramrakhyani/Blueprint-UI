@@ -1,5 +1,4 @@
-<form method="POST" action="{{ $action }}">
+<form method="{{ $method }}" action="{{ $action }}">
     @csrf
-    {{ $slot }}
-    <button class="btn btn-primary mt-3">Save</button>
+    {!! $content !!}
 </form>
