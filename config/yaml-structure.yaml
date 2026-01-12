@@ -1,0 +1,33 @@
+resources:
+  - name: blog
+    model: Blog
+    table: blogs
+
+    generate:
+      model: true
+      migration: true
+      controller: true
+
+    fields:
+      - name: title
+        type: string
+        length: 255
+        validation: required|string|max:255
+
+      - name: slug
+        type: string
+        unique: true
+        validation: required|string|unique:blogs,slug
+
+      - name: content
+        type: text
+        validation: required|string
+
+      - name: status
+        type: enum
+        values: [draft, published]
+        validation: required|in:draft,published
+
+      - name: published_at
+        type: datetime
+        nullable: true
