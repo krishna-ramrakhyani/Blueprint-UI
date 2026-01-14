@@ -46,9 +46,14 @@ Think **Laravel + declarative UI + runtime composition**.
 
 ## 🚀 Installation
 
-### 1. Require the package
+---
+#### Initial Step: Clone the Repo
 
-If using locally (recommended during development):
+---
+
+### 1. Open Composer.json and Require the package
+
+If using locally (recommended during development) turn "minimum-stability" to -> "dev" , then:
 
 ```json
 "repositories": [
